@@ -22,9 +22,9 @@ Full-stack developer with **10 years of experience** building web applications, 
 - Delivered features across **8 projects**: for a major US hotel management company, a management-agreement and billing system integrated with the **JD Edwards ERP**, a hotel inspection platform and digital-concierge sites for two resorts; plus two Mexican e-invoicing (CFDI) systems, a platform for another client and the agency's own products.
 - Built bulk contract updates via CSV import/export and billing-calculation logs for the ERP import, and ported the job scheduler (config, logs, monitor) to the two e-invoicing systems.
 - Upgraded a production system to **Symfony 7 and PHP 8.4** with a new admin UI in 1–2 weeks, planned as a spec and executed with **AI coding agents**; upgraded another app from Symfony 4 to 7.4 the same way.
-- Moved two resort concierge sites from manual edits to a **Strapi** CMS, so the client edits its own content.
+- Built two resort digital-concierge sites with **Next.js, React and TypeScript**, then moved them from manual edits to a **Strapi** CMS (content models, data-loading scripts, media on S3), so the client edits its own content.
 - Built and consumed REST APIs, worked with relational databases (SQL), and collaborated in fully remote, English-documented codebases.
-- Stack: **PHP, Symfony, SQL, Git**.
+- Stack: **PHP, Symfony, SQL, Next.js, TypeScript, Strapi, Git**.
 
 **Frontend Lead — Alprestamo** · *2021 – 2023*
 
