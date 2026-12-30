@@ -53,7 +53,7 @@ Full-stack developer with **10 years of experience** building web applications, 
 ## Languages
 
 - **Spanish** — Native
-- **English** — Professional working proficiency (daily use: documentation, code, remote work with US clients)
+- **English** — Professional working proficiency (years of experience working with US clients in English)
 
 ---
 
